@@ -1,4 +1,4 @@
-loadstring(game:HttpGet("https://cdn.sourceb.in/bins/ej1P22FR5T/0"))()
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/50gFvd7mTO/0"))()
 --[[
     Script Name: vdawng Script
     Game: Anime Adventures
